@@ -280,7 +280,7 @@ fetch('tokyo_facilities.geojson?v=' + Date.now())
     allFeatures = data.features;
     const official = new Set(allFeatures.filter(f => f.properties.category.endsWith('（区の公式情報）') || f.properties.source.indexOf('品川区の公式') === 0).map(f => f.properties.ward));
     document.getElementById('src').textContent = official.size === WARDS.length
-      ? '各区の公式サイトの情報（2026-10-17確認）。区ごとに施設の呼び名が違い（区民館・地区会館・住区センター等）、公式サイトに載る範囲を掲載しています'
+      ? '各区の公式サイトの情報（2026-12-24に全23区の一覧を見直し）。区ごとに施設の呼び名が違い（区民館・地区会館・住区センター等）、公式サイトに載る範囲を掲載しています'
       : '区の公式情報：' + official.size + '区。その他の区はOpenStreetMapの登録データ（登録漏れあり）';
     const sel = document.getElementById('ward');
     const have = new Set(allFeatures.map(f => f.properties.ward));
@@ -322,7 +322,7 @@ legend.onAdd = function () {
     <span style="background:#2171b5"></span>地域交流センター（区の公式情報）<br>
     <span style="background:#0b7285"></span>地域活動センター（区の公式情報）<br>
     <span style="background:#888888"></span>その他施設<br>
-    <span style="background:#c2255c"></span>認知症カフェ（一部の区のみ・チェックを入れると表示）<br><span style="background:#f3b1c9"></span>　同・会場と日程が未確認（問い合わせ先の位置）
+    <span style="background:#c2255c"></span>認知症カフェ（全23区・チェックを入れると表示）<br><span style="background:#f3b1c9"></span>　同・会場と日程が未確認（問い合わせ先の位置）
   `;
   return div;
 };
@@ -336,7 +336,7 @@ layerCtl.onAdd = function () {
   const div = L.DomUtil.create('div', 'layer-ctl');
   div.innerHTML = '<b>表示する地図</b>' +
     '<label><input id="chk-fac" type="checkbox" checked>地域センター・区民集会所など</label>' +
-    '<label><input id="chk-cafe" type="checkbox">認知症カフェ（一部の区のみ）</label>' +
+    '<label><input id="chk-cafe" type="checkbox">認知症カフェ（全23区）</label>' +
     '<small id="cafe-msg"></small>';
   L.DomEvent.disableClickPropagation(div);
   div.querySelector('#chk-fac').addEventListener('change', function (e) {
