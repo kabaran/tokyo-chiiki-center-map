@@ -2913,35 +2913,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.697174,
-     35.625423
-    ]
-   },
-   "properties": {
-    "name": "Dカフェ・がーべら",
-    "category": "認知症カフェ",
-    "ward": "目黒区",
-    "district": "目黒本町",
-    "venue": "目黒本町の民家（NPOソシオキュアアンドケアサポートとの協働）",
-    "address": "東京都目黒区目黒本町1-6-11",
-    "schedule": "毎月第3木曜日 13:30～15:30",
-    "fee": "300円（1回）",
-    "reservation": "記載なし（休止・会場変更があるため事前に確認）",
-    "paused": false,
-    "geocode": "国土地理院 住所検索（住所からの推定・未確認）",
-    "geocode_match": "東京都目黒区目黒本町一丁目６番１１号",
-    "geocode_note": "会場の住所は、Dカフェのサイトの各ページ（画像）から読み取り。読み違いがありえます",
-    "source": "目黒区「認知症カフェ」ページ（開催日。2023年8月更新）と、運営のNPOのサイト「目黒区の認知症カフェ Dカフェ」（会場）",
-    "source_url": "https://www.city.meguro.tokyo.jp/fukushisougou/kenkoufukushi/koureisha/ninchisyocafe.html",
-    "contact_org": "NPO法人Dカフェまちづくりネットワーク",
-    "phone": "03-3719-5592"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      139.704422,
      35.627693
     ]
